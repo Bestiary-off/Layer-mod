@@ -1,12 +1,16 @@
 {
   "id": "LayerMod",
-  "name": "Слой",
-  "display_name": "Слой",
-  "author": ["Bestiary"],
-  "description": "Новая шкала «Слой»: 3 колоды, 7 джокеров, 2 таро, спектральная карта и Слоёная печать.",
+  "name": "Layer",
+  "display_name": "Layer",
+  "author": [
+    "Bestiary"
+  ],
+  "description": "Новая шкала «Слой»: 3 колоды, 15 джокеров, боссы, испытания, новые руки и Слоёная печать.",
   "prefix": "layer",
   "main_file": "main.lua",
-  "version": "0.1.0-alpha",
+  "version": "0.2.0",
   "badge_colour": "9B59B6",
-  "dependencies": ["Steamodded (>=1.0.0~BETA)"]
+  "dependencies": [
+    "Steamodded (>=1.0.0~BETA)"
+  ]
 }

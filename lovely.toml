@@ -12,7 +12,7 @@ priority = 10
 target = "game.lua"
 pattern = 'G\.GAME\.chips\s*-\s*G\.GAME\.blind\.chips\s*>=\s*0'
 position = "at"
-payload = "(G.GAME.chips - G.GAME.blind.chips >= 0 and LAYER.layer_ok())"
+payload = "((G.GAME.chips - G.GAME.blind.chips >= 0 or LAYER.chips_free()) and LAYER.layer_ok())"
 
 # Проверка в конце раунда (победа или проигрыш)
 [[patches]]
@@ -20,4 +20,4 @@ payload = "(G.GAME.chips - G.GAME.blind.chips >= 0 and LAYER.layer_ok())"
 target = "functions/state_events.lua"
 pattern = 'G\.GAME\.chips\s*-\s*G\.GAME\.blind\.chips\s*>=\s*0'
 position = "at"
-payload = "(G.GAME.chips - G.GAME.blind.chips >= 0 and LAYER.layer_ok())"
+payload = "((G.GAME.chips - G.GAME.blind.chips >= 0 or LAYER.chips_free()) and LAYER.layer_ok())"

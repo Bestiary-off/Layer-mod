@@ -1,58 +1,185 @@
-# Слой / Layer — Balatro mod (alpha 0.1.0)
+# Слой / Layer — мод для Balatro (альфа 0.2.0)
 
-**RU** · [EN below](#english)
+**RU** · [English below](#english)
 
-Новая механика «Слой»: чтобы пройти блайнд, нужно заполнить **две шкалы** — обычный счёт фишек и шкалу Слоя. Слой копится за **повторы**: каждый ретриггер карты, каждое копирование способности джокера (Чертёж, Мозговой штурм и т. п.) даёт +1 очко Слоя.
+## Что это
 
-- Цель Слоя: 3 на первом блайнде, +2 за каждый следующий; на новом анте цель босса ×2 (анте 1: 3/5/7, анте 2: 14/16/18, анте 3: 36/38/40). Ваучеры, снижающие анте, снижают и цель.
-- Деньги за быстрое заполнение: за 1 руку $4, за 2 — $3, за 3 — $2, за 4 — $1.
-- Механика и новые карты работают **только на трёх новых колодах**.
+Мод добавляет в Balatro вторую шкалу — **Слой**. Чтобы пройти блайнд, теперь нужно заполнить **обе шкалы**: обычный счёт фишек и шкалу Слоя.
 
-### Колоды
-- **Колода судьбы** — только картинки и тузы, все с красной печатью.
-- **Просвещённая колода** — 0 слотов расходников; после победы над боссом бесплатный мега-набор Таро; на старте негативный вечный «Бюллетень».
-- **Повторная колода** — случайные карты со случайными печатями, −1 слот джокера.
+**Как набирать Слой:** каждый **повтор** даёт +1 очко Слоя. Повтор — это любое повторное срабатывание: ретриггер карты (Красная печать, Бюллетень и т. п.) или копия способности джокера (Чертёж, Мозговой штурм).
 
-### Джокеры (8)
-| Джокер | Редкость | Эффект |
+**Сколько нужно:**
+- Анте 1: 3 / 5 / 7 (малый / большой / босс).
+- Анте 2: 14 / 16 / 18. Анте 3: 36 / 38 / 40. Дальше цель продолжает расти.
+- Ваучеры, которые снижают анте, снижают и цель Слоя.
+- Нужное количество видно заранее, на экране выбора блайнда.
+
+**Награда за скорость:** заполнил Слой за 1 руку — $4, за 2 — $3, за 3 — $2, за 4 — $1.
+
+**Где работает:** механика Слоя и все новые карты появляются **только** на трёх колодах мода и в трёх испытаниях мода. Обычные колоды не меняются.
+
+## Колоды
+
+| Колода | Особенность |
+|---|---|
+| Колода судьбы | Только картинки и тузы, у всех Красная печать |
+| Просвещённая колода | Нет слотов расходников; после каждого босса бесплатный Мега-набор таро; на старте негативный вечный Бюллетень |
+| Повторная колода | Случайные карты со случайными печатями; −1 слот джокера |
+
+## Джокеры (15)
+
+| Джокер | Редкость | Что делает |
 |---|---|---|
 | Джокер судьбы | Обычный | +5 Слоя и +75 фишек за руку |
 | Немой | Необычный | +3 Слоя за каждый повтор |
-| Накопительный | Необычный | +50 Слоя, если карта/джокер сработали 4 раза за руку |
+| Накопительный | Необычный | +50 Слоя, если карта или джокер сработали 4 раза за руку |
 | Быстрый | Необычный | +15 Слоя за Фулл-хаус |
-| Торт | Редкий | ×1.25 Слоя руки за каждую разыгранную пику |
+| Торт | Редкий | ×1.25 к Слою руки за каждую сыгранную пику |
 | Адский | Обычный | +10 Слоя и −10 фишек за каждый повтор |
-| Могучий | Редкий | ×1.5 Слоя, если в руке есть туз |
-| Толстый | Обычный | При Сете: +5 множ. и +2 Слоя за каждый повтор |
+| Могучий | Редкий | ×1.5 к Слою руки, если в ней есть туз |
+| Толстый | Обычный | При Сете: +5 множителя и +2 Слоя за каждый повтор |
+| Одинокий | Необычный | +10 Слоя. Когда Слой заполнен — превращается в Радостного |
+| Радостный | (только превращением) | +50 фишек и +5 множителя. Когда набран счёт фишек — снова Одинокий |
+| Бум | Обычный | +30 Слоя, с каждым разом на 5 меньше. На нуле взрывается |
+| Мерзкий | Редкий | Когда джокер повторяет другого, тот срабатывает ещё раз, но отключается на следующую руку |
+| Сберегательный счёт | Необычный | $1 за каждые 25% переполнения Слоя (максимум 200%) |
+| Выживший | Обычный | Если в последней руке Слоя не хватило не больше 30% — погибает и засчитывает блайнд |
+| Ярость | Необычный | Каждый повтор заряжает её. На 5 зарядах следующая карта срабатывает ещё раз |
 
-### Карты
+## Карты, печать и тег
+
 - **Путешественник** (Таро) — случайная печать на 1 карту.
 - **Чума** (Спектральная) — Слоёная печать на 1 карту.
-- **Просвета** (Спектральная) — случайные печати на все карты в руке, −1 сброс.
-- **Слоёная печать** — карта срабатывает ещё раз; на повторе её фишки уходят в Слой, а не в счёт.
+- **Просвета** (Спектральная) — случайные печати на все карты в руке, −1 сброс навсегда.
+- **Слоёная печать** — карта срабатывает ещё раз; на повторе её фишки идут в Слой, а не в счёт.
+- **Слоёный тег** — следующий блайнд не требует Слоя, но забирает половину ваших денег.
 
-### Установка
-Нужны [Lovely](https://github.com/ethangreen-dev/lovely-injector) и [Steamodded](https://github.com/Steamodded/smods) 1.0+.
-Распакуйте папку `LayerMod` в папку модов (`%AppData%\Balatro\Mods\` на Windows, `~/Library/Application Support/Balatro/Mods/` на macOS). Через r2modman / Thunderstore Mod Manager ставится в один клик.
+## Новые покерные руки
 
-Это альфа: возможны баги и правки баланса. Отзывы очень приветствуются!
+- **Чрезстрит** — 5 карт подряд через одну: 10 8 6 4 2, 9 7 5 3 A. Улучшается планетой **Солнце**.
+- **Чрезстрит-флеш** — то же, но одной масти. Улучшается планетой **Нова**.
+
+## Боссы
+
+- **Слайм** — Слоя нужно в 2 раза больше.
+- **Распределитель** — каждая рука даёт на 50% меньше Слоя.
+- **Жадный** — каждый повтор забирает $1.
+
+## Испытания
+
+- **Первый слой** — только обычные джокеры; цель Слоя всего 25%; на старте вечный негативный Джокер судьбы.
+- **Обратный отсчёт** — каждая карта и каждый джокер живут 5 использований; на старте 2 Бюллетеня.
+- **Чистый слой** — фишки не нужны, только Слой; в магазине только джокеры мода; все карты со Слоёной печатью; цель Слоя +5.
+
+## Установка
+
+1. Установите [Lovely](https://github.com/ethangreen-dev/lovely-injector) и [Steamodded](https://github.com/Steamodded/smods).
+2. Распакуйте папку `LayerMod` в папку модов:
+   - Windows: `%AppData%\Balatro\Mods\`
+   - macOS: `~/Library/Application Support/Balatro/Mods/`
+3. Запустите игру и выберите одну из колод мода или испытание.
+
+Через r2modman / Thunderstore Mod Manager мод ставится в один клик вместе со Steamodded.
+
+## Об авторстве
+
+Идея, весь арт, баланс и тестирование — мои (**Bestiary**). Нейросетью написан только код.
+
+## Что дальше
+
+Скоро выложу **роадмап**: список возможных нововведений в следующих версиях.
+
+Это альфа-версия: возможны баги и правки баланса. Буду рад отзывам и найденным ошибкам!
 
 ---
 
 ## English
 
-A new **Layer** mechanic: to beat a blind you must fill **two meters** — the usual chip score and the Layer meter. Layer is earned through **repeats**: every card retrigger and every copied joker ability (Blueprint, Brainstorm, etc.) gives +1 Layer.
+## What is it
 
-- Layer target: 3 on the first blind, +2 per blind; the boss target doubles each new ante (ante 1: 3/5/7, ante 2: 14/16/18, ante 3: 36/38/40). Ante-lowering vouchers lower it too.
-- Fill it fast for money: 1 hand = $4, 2 = $3, 3 = $2, 4 = $1.
-- The mechanic and new cards only appear on the **three new decks**.
+This mod adds a second meter to Balatro: **Layer**. To beat a blind you now have to fill **both meters**: the usual chip score and the Layer meter.
 
-**Decks:** Deck of Fate (face cards and Aces only, all with Red Seals) · Enlightened Deck (0 consumable slots, free Mega Arcana Pack after each boss, starts with a Negative Eternal Hanging Chad) · Repeat Deck (random cards with random seals, −1 joker slot).
+**How to earn Layer:** every **repeat** gives +1 Layer. A repeat is any extra trigger: a card retrigger (Red Seal, Hanging Chad, etc.) or a copied joker ability (Blueprint, Brainstorm).
 
-**Jokers:** Joker of Fate (+5 Layer, +75 chips) · Mute Joker (+3 Layer per repeat) · Hoarding Joker (+50 Layer when a card/joker triggers 4 times) · Quick Joker (+15 Layer on Full House) · Cake (×1.25 Layer per scored Spade) · Hell Joker (+10 Layer, −10 chips per repeat) · Mighty Joker (×1.5 Layer with an Ace) · Fat Joker (Three of a Kind: +5 Mult, +2 Layer per repeat).
+**How much you need:**
+- Ante 1: 3 / 5 / 7 (small / big / boss).
+- Ante 2: 14 / 16 / 18. Ante 3: 36 / 38 / 40. It keeps growing after that.
+- Vouchers that lower the ante lower the Layer target too.
+- The required Layer is shown on the blind select screen.
 
-**Cards:** The Traveler (Tarot, random seal on 1 card) · Plague (Spectral, Layered Seal on 1 card) · Glimpse (Spectral, random seals on the whole hand, −1 discard) · **Layered Seal** (retriggers the card; the repeat's chips go into Layer instead of score).
+**Speed bonus:** fill the Layer in 1 hand for $4, in 2 for $3, in 3 for $2, in 4 for $1.
 
-**Install:** requires [Lovely](https://github.com/ethangreen-dev/lovely-injector) and [Steamodded](https://github.com/Steamodded/smods) 1.0+. Drop the `LayerMod` folder into your `Mods` folder, or install with r2modman / Thunderstore Mod Manager.
+**Where it applies:** the Layer mechanic and all new cards appear **only** on the mod's three decks and three challenges. Vanilla decks are unchanged.
 
-This is an alpha — expect bugs and balance changes. Feedback welcome!
+## Decks
+
+| Deck | Feature |
+|---|---|
+| Deck of Fate | Face cards and Aces only, all with Red Seals |
+| Enlightened Deck | No consumable slots; free Mega Arcana Pack after each boss; starts with a Negative Eternal Hanging Chad |
+| Repeat Deck | Random cards with random seals; −1 joker slot |
+
+## Jokers (15)
+
+| Joker | Rarity | Effect |
+|---|---|---|
+| Joker of Fate | Common | +5 Layer and +75 chips per hand |
+| Mute Joker | Uncommon | +3 Layer per repeat |
+| Hoarding Joker | Uncommon | +50 Layer if a card or joker triggers 4 times in one hand |
+| Quick Joker | Uncommon | +15 Layer on a Full House |
+| Cake | Rare | ×1.25 hand Layer per scored Spade |
+| Hell Joker | Common | +10 Layer and −10 chips per repeat |
+| Mighty Joker | Rare | ×1.5 hand Layer if the hand contains an Ace |
+| Fat Joker | Common | With Three of a Kind: +5 Mult and +2 Layer per repeat |
+| Lonely Joker | Uncommon | +10 Layer. Becomes Joyful Joker once the Layer is full |
+| Joyful Joker | (transform only) | +50 chips and +5 Mult. Turns back into Lonely once the chip score is reached |
+| Boom Joker | Common | +30 Layer, 5 less each time. Explodes at zero |
+| Mean Joker | Rare | When a joker repeats another, that joker triggers once more but is disabled next hand |
+| Savings Account | Uncommon | $1 for every 25% of Layer overflow (up to 200%) |
+| Survivor Joker | Common | If the last hand leaves you at most 30% short on Layer, it dies and the blind counts as beaten |
+| Rage | Uncommon | Each repeat charges it. At 5 charges the next card retriggers once more |
+
+## Cards, seal and tag
+
+- **The Traveler** (Tarot) — random seal on 1 card.
+- **Plague** (Spectral) — Layered Seal on 1 card.
+- **Glimpse** (Spectral) — random seals on every card in hand, −1 discard permanently.
+- **Layered Seal** — the card retriggers; the repeat's chips go to Layer instead of score.
+- **Layered Tag** — the next blind needs no Layer, but takes half your money.
+
+## New poker hands
+
+- **Skip Straight** — 5 cards in a row, skipping every other rank: 10 8 6 4 2, 9 7 5 3 A. Leveled by the planet **The Sun**.
+- **Skip Straight Flush** — the same, all one suit. Leveled by the planet **Nova**.
+
+## Bosses
+
+- **The Slime** — needs 2× Layer.
+- **The Splitter** — every hand gives 50% less Layer.
+- **The Greedy** — every repeat costs $1.
+
+## Challenges
+
+- **First Layer** — Common jokers only; Layer target only 25%; start with an Eternal Negative Joker of Fate.
+- **Countdown** — every card and joker lasts 5 uses; start with 2 Hanging Chads.
+- **Pure Layer** — no chips needed, only Layer; only mod jokers in the shop; every card has a Layered Seal; Layer target +5.
+
+## Install
+
+1. Install [Lovely](https://github.com/ethangreen-dev/lovely-injector) and [Steamodded](https://github.com/Steamodded/smods).
+2. Put the `LayerMod` folder into your Mods folder:
+   - Windows: `%AppData%\Balatro\Mods\`
+   - macOS: `~/Library/Application Support/Balatro/Mods/`
+3. Start the game and pick one of the mod's decks or challenges.
+
+With r2modman / Thunderstore Mod Manager it installs in one click together with Steamodded.
+
+## Credits
+
+The idea, all the art, the balance and the testing are mine (**Bestiary**). Only the code was written by AI.
+
+## What's next
+
+A **roadmap** with possible features for future versions is coming soon.
+
+This is an alpha: expect bugs and balance changes. Feedback and bug reports are very welcome!
