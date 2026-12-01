@@ -1,0 +1,23 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 10
+
+# Блайнд считается пройденным, только если заполнены ОБЕ шкалы:
+# обычные очки и шкала слоя. Вне колод слоя LAYER.layer_ok() всегда true.
+
+# Проверка после каждой сыгранной руки
+[[patches]]
+[patches.regex]
+target = "game.lua"
+pattern = 'G\.GAME\.chips\s*-\s*G\.GAME\.blind\.chips\s*>=\s*0'
+position = "at"
+payload = "(G.GAME.chips - G.GAME.blind.chips >= 0 and LAYER.layer_ok())"
+
+# Проверка в конце раунда (победа или проигрыш)
+[[patches]]
+[patches.regex]
+target = "functions/state_events.lua"
+pattern = 'G\.GAME\.chips\s*-\s*G\.GAME\.blind\.chips\s*>=\s*0'
+position = "at"
+payload = "(G.GAME.chips - G.GAME.blind.chips >= 0 and LAYER.layer_ok())"
